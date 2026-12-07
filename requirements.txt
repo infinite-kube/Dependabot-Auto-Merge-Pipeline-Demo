@@ -25,7 +25,7 @@ urllib3==2.8.0
 # Authentication & Security
 PyJWT==2.15.1
 cryptography==50.0.2
-bcrypt==5.0.0
+bcrypt==5.1.0
 python-jose==3.5.0
 
 # Utilities
