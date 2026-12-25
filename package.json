@@ -84,7 +84,7 @@
     "npm-check-updates": "23.1.1",
     "handlebars": "4.7.10",
     "highlight.js": "11.13.0",
-    "marked": "18.4.2",
+    "marked": "18.4.4",
     "serialize-javascript": "7.1.5",
     "elliptic": "6.6.1",
     "ssri": "14.0.0"
